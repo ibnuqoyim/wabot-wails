@@ -1,0 +1,31 @@
+Cara Order:
+
+1. Pilih produk yang diinginkan
+2. Kirim pesan dengan format:
+   ORDER [Nama Produk] [Jumlah]
+   Contoh: ORDER Sourdough Original 2
+
+3. Konfirmasi alamat pengiriman
+4. Kami akan kirim total harga + ongkir
+5. Transfer ke rekening:
+   BCA 1234567890 a.n. Toko Sourdough
+6. Kirim bukti transfer
+7. Pesanan akan diproses
+
+Waktu Pemesanan:
+- Pre-order: H-1 sebelum jam 18.00
+- Same day: Tergantung ketersediaan stock
+
+Pengiriman:
+- Tersedia pengiriman via GoSend/Grab
+- Ongkir ditanggung pembeli
+- Gratis ongkir untuk pembelian min. 3 pcs (area tertentu)
+
+Pickup:
+- Bisa pickup langsung di toko
+- Alamat: Jl. Roti Enak No. 123, Jakarta
+- Jam operasional: 09.00 - 18.00
+
+Pembatalan:
+- Pembatalan maksimal 6 jam sebelum pickup/pengiriman
+- Refund 100% jika pembatalan sesuai ketentuan
